@@ -36,7 +36,7 @@ public class Implementation {
         Node temp = a;
 
         while(temp != null) {
-            System.out.print(temp.val+ " ");
+        //    System.out.print(temp.val+ " ");
             temp = temp.next;
         }
 
